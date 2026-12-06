@@ -1,4 +1,4 @@
-# Author: Nam Phương Đông
+# Author: Nam Phương Đông - knam2182011
 # License: The Unlicense (Public Domain)
 
 import struct
