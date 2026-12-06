@@ -1,6 +1,3 @@
-# RIFF-MIDS-to-SMF
-RIFF - MIDS to SMF
-
 # RIFF MIDS to Standard MIDI Converter
 
 A zero-dependency Python command-line tool that converts legacy **RIFF MIDS** (MIDI Stream) audio files into **Standard MIDI Format 0** (`.mid`).
@@ -17,7 +14,7 @@ A zero-dependency Python command-line tool that converts legacy **RIFF MIDS** (M
 Run the script from your terminal or command prompt:
 
 ```bash
-python convert_to_rrct.py <path_to_source_file.mids>
+python m2m.py <path_to_source_file.mids>
 ```
 
 The converted file will be saved in the same directory as the source file under the name `RRCT.mid`.
